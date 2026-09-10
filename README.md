@@ -33,7 +33,8 @@
 ## 📜 Certifications
 
 *   [Google Data Analytics — Coursera](https://coursera.org/share/65b583738444b8df550d2f6bd851bbdd)
-*   [Data Quality Masterclass — Udemy](YOUR_UDEMY_LINK_HERE)
+*   [Manual Software Testing — Udemy](https://www.udemy.com/certificate/UC-9e76970c-e48a-430d-a053-ba64df2218a5)
+*   [Data Quality Masterclass — Udemy](https://www.udemy.com/certificate/UC-e873ba06-8260-457e-9e1f-a76030fb247f)
 
 ---
 
