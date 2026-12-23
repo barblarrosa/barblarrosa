@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/denvercoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=4000&pause=1500&color=00FF00&center=true&vCenter=true&width=650&lines=Advanced+Technical++Support+Analyst;Customer+Service+Supervisor;Data+Analyst+%26+Data+Quality" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=4000&pause=1500&color=00FF00&center=true&vCenter=true&width=650&lines=Advanced+Technical+Analyst;Customer+Service+Supervisor;Data+Analyst+%26+Data+Quality" alt="Typing SVG" />
   </a>
 </p>
 
