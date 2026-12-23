@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/denvercoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=4000&pause=1500&color=00FF00&center=true&vCenter=true&width=650&lines=Advanced+Technical+Analyst;Customer+Service+Supervisor;Data+Analyst+%26+Data+Quality" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=4000&pause=1500&color=00FF00&center=true&vCenter=true&width=650&lines=Advanced+Technical+Analyst;Customer+Service+Supervisor;Manual+Testing+%26+Data+Analyst" alt="Typing SVG" />
   </a>
 </p>
 
@@ -47,7 +47,7 @@
   <a href="https://www.linkedin.com/in/barbaralarrosa" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-007ec6?style=flat-square&logo=linkedin&logoColor=white&labelColor=555555" alt="LinkedIn Connect">
   </a>
-  <a href="mailto:barbaralarrosa07@gmail.com">
+  <a href="mailto:info@barbaralarrosa.com">
     <img src="https://img.shields.io/badge/EMAIL-CONTACT-ea4335?style=flat-square&logo=gmail&logoColor=ea4335&labelColor=555555" alt="Email Contact">
   </a>
 </p>
