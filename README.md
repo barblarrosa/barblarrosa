@@ -9,10 +9,15 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Manual%20Testing-Fresher-007ec6?style=flat-square&logoWidth=0&labelColor=555555" alt="Manual Testing Fresher">
+  <img src="https://img.shields.io/badge/Manual%20Testing-Junior-007ec6?style=flat-square&logoWidth=0&labelColor=555555" alt="Manual Testing Junior">
   <img src="https://img.shields.io/badge/API%20Testing-Postman-f37022?style=flat-square&logoWidth=0&labelColor=555555" alt="API Testing Postman">
   <img src="https://img.shields.io/badge/Account%20%26%20Team%20Management-Experienced-00FF00?style=flat-square&logoWidth=0&labelColor=555555" alt="Account and Team Management Experienced">
 </p>
+
+---
+## Projects
+
+[KanbanFlow Manual Testing](https://github.com/barblarrosa/kanbanflow-manual-testing): practice project with requirements, a test plan, 12 test cases, evidence and a test summary.
 
 ---
 ## 🛠️ Tools & Tech Stack
